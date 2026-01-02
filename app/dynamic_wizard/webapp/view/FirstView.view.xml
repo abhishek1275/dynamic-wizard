@@ -1,0 +1,11 @@
+<mvc:View controllerName="sap.ui.dynamicwizard.controller.FirstView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+         <Wizard
+        id="wizard"
+        complete=".onFinish"/>
+
+    </Page>
+</mvc:View>
